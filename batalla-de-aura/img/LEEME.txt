@@ -1,0 +1,1 @@
+Retratos opcionales (cuadrados, png/jpg) para las cartas de selección. Se registran en el campo img del personaje.

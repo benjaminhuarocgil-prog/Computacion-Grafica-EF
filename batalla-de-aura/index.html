@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Verdadero GOTY</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Lienzo WebGL -->
+  <div id="stage"></div>
+
+  <!-- ===== HUD de batalla ===== -->
+  <div id="hud" class="hidden">
+    <div class="pl" id="hudP0">
+      <div class="pl-name"></div>
+      <div class="pl-aura"><span class="num">0</span><small>AURA</small></div>
+      <div class="pl-ap"></div>
+      <div class="pl-ulti"></div>
+    </div>
+
+    <div id="hudCenter">
+      <div id="roundLabel"></div>
+      <div id="diffLabel"></div>
+      <div id="phases">
+        <span data-p="elegir">Elegir</span><i>›</i>
+        <span data-p="secuencia">Secuencia</span><i>›</i>
+        <span data-p="emote">Emote</span>
+      </div>
+      <div id="turnLabel"></div>
+    </div>
+
+    <div class="pl right" id="hudP1">
+      <div class="pl-name"></div>
+      <div class="pl-aura"><span class="num">0</span><small>AURA</small></div>
+      <div class="pl-ap"></div>
+      <div class="pl-ulti"></div>
+    </div>
+
+    <div id="hudButtons">
+      <button id="btnSwap" class="hidden">Cambiar personaje</button>
+      <button id="btnMute">Sonido: sí</button>
+      <button id="btnExit">Salir (Esc)</button>
+    </div>
+  </div>
+
+  <!-- Menú de emotes del jugador activo -->
+  <div id="emoteMenu" class="hidden"></div>
+
+  <!-- Secuencia de teclas (QTE) -->
+  <div id="qte" class="hidden">
+    <div id="qteLabel"></div>
+    <div id="qteSeq"></div>
+    <div id="qteTarget"><div id="qteRing"></div><div id="qteKey"></div></div>
+    <div id="qteJudge"></div>
+    <div id="qteHint">Pulsa la flecha (o WASD) cuando el anillo toque el círculo</div>
+  </div>
+
+  <div id="floaters"></div>
+  <div id="banner"></div>
+  <div id="flash"></div>
+
+  <!-- ===== Pantallas ===== -->
+  <section id="scrMenu" class="screen">
+    <h1>EL VERDADERO<br><span>GOTY</span></h1>
+    <p class="tag">Combate por turnos de emotes virales. Más precisión, más aura.</p>
+    <div id="diffPick" role="group" aria-label="Dificultad"></div>
+    <div id="diffInfo"></div>
+    <div class="menu-btns">
+      <button data-mode="2p">2 Jugadores<small>Mismo teclado, por turnos</small></button>
+      <button data-mode="cpu">Contra CPU<small>Tú contra la máquina</small></button>
+      <button data-mode="practice">Práctica<small>Sin energía ni rondas: prueba todos los emotes y ultis</small></button>
+    </div>
+    <div class="howto">
+      <b>Cómo se juega:</b> en tu turno eliges un emote (clic o teclas 1–8). Aparece una secuencia de flechas:
+      pulsa cada una cuando el anillo toque el círculo. Al terminar se reproduce el emote y ganas aura según tu precisión.
+      Si fallas todas, haces el ridículo y pierdes aura. Los emotes fuertes gastan energía y la ulti gasta la barra completa.
+    </div>
+  </section>
+
+  <section id="scrSelect" class="screen hidden">
+    <h2 id="selTitle"></h2>
+    <div id="selInfo"></div>
+    <div id="selGrid"></div>
+    <button id="selBack" class="ghost">Volver al menú</button>
+  </section>
+
+  <section id="scrEnd" class="screen hidden">
+    <h2 id="endTitle"></h2>
+    <div id="endStats"></div>
+    <div class="menu-btns row">
+      <button id="endRematch">Revancha</button>
+      <button id="endSelect">Cambiar personajes</button>
+      <button id="endMenu">Menú</button>
+    </div>
+  </section>
+
+  <!-- Three.js r128 (UMD) + complementos clásicos de examples/js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/utils/SkeletonUtils.js"></script>
+
+  <!-- Módulos del juego (orden importa) -->
+  <script src="js/config.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/scene.js"></script>
+  <script src="js/retarget.js"></script>
+  <script src="js/fighter.js"></script>
+  <script src="js/qte.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>

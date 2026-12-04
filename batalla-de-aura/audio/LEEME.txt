@@ -1,0 +1,10 @@
+Todos los audios del juego van en esta carpeta: efectos (mp3/ogg/wav) y música de fondo aquí,
+música corta de cada emote en audio/emotes/.
+
+Registra las rutas en js/config.js, dentro de SOUNDS. Ejemplo:
+  music: 'audio/maintheme.mp3'
+  emotes: { six_seven: 'audio/emotes/six_seven.mp3', ... }
+  sfx: { cringe: 'audio/cringe.mp3', ... }
+
+Lo que quede en null se reproduce con un sonido sintetizado.
+Usa solo audio libre de derechos (por ejemplo Pixabay) y anota la fuente para el documento.

@@ -1,0 +1,9 @@
+Pon aquí una animación .glb por archivo. Sirve para todos los personajes con rig de Mixamo.
+
+Nombres sugeridos (luego se registran en js/config.js → ANIMS):
+  idle.glb  six_seven.glb  dab.glb  floss.glb  robot.glb  paso_viral.glb  aura_farming.glb
+  respirar.glb  ulti.glb  fall.glb  laugh.glb  victory.glb  defeat.glb
+  ulti_<personaje>.glb   → va en el campo "anims" de ese personaje
+
+Al bajar de Mixamo elige FBX, "With Skin", 30 fps, y conviértelo a .glb (o pásale el .fbx a Claude).
+"With Skin" incluye la pose de reposo, que se usa para adaptar la animación a otros cuerpos.

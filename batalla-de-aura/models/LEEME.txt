@@ -1,0 +1,14 @@
+Pon aquí los modelos .glb de los personajes.
+
+Luego regístralos en js/config.js, dentro de ROSTER:
+  glb: 'models/mi_personaje.glb'
+
+Nombres de animación (clips) que busca el juego, en minúsculas:
+  idle, six_seven, dab, floss, robot, paso_viral, aura_farming, respirar, ulti,
+  fall, laugh, victory, defeat
+
+Si tus clips se llaman distinto, usa el campo "clips" del personaje, por ejemplo:
+  clips: { idle: 'Breathing Idle', fall: 'Falling Forward Death' }
+
+Al abrir el juego con servidor local, la consola del navegador (F12) muestra
+los nombres reales de los clips de cada modelo.
