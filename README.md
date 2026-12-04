@@ -23,7 +23,7 @@ No hace falta instalar nada más (no usa npm ni librerías extra).
    ```
 
    Si `python` no se reconoce, prueba con `py servidor.py`.
-3. Abre en el navegador: **http://localhost:8000**
+3. Abre en el navegador: https://vercel.com/prueba-29ec/computacion-grafica-ef-batalla-de-aura 
 4. Para cerrar el servidor, vuelve a la terminal y pulsa **Ctrl + C**.
 
 > **Importante:** no abras `index.html` con doble clic. Los modelos 3D (.glb) solo cargan a través
